@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "ghostfolio",
+  "displayName": "Ghostfolio",
+  "version": "1.0.0",
+  "description": "Connect AI agents to Ghostfolio wealth management MCP server for portfolio allocation, performance, activities, watchlist, scratchpad, and trade imports.",
+  "author": {
+    "name": "Ken Tandrian",
+    "url": "https://github.com/KenTandrian"
+  },
+  "homepage": "https://ghostfol.io",
+  "repository": "https://github.com/KenTandrian/agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "ghostfolio",
+    "wealth-management",
+    "portfolio",
+    "investing",
+    "personal-finance",
+    "mcp"
+  ]
+}
