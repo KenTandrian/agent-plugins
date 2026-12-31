@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "sure",
+  "displayName": "Sure",
+  "version": "1.0.0",
+  "description": "Personal finance workflows for Sure MCP: ledger freshness audits, monthly statement reconciliation, transfer linking, and safe rule and bill maintenance.",
+  "author": {
+    "name": "Ken Tandrian",
+    "url": "https://github.com/KenTandrian"
+  },
+  "homepage": "https://sure.am",
+  "repository": "https://github.com/KenTandrian/agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "sure",
+    "personal-finance",
+    "budgeting",
+    "reconciliation",
+    "accounting",
+    "mcp"
+  ]
+}
